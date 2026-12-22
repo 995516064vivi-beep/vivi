@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-22",
   "brand": [
     {
       "title": "本周值得关注的 6 个品牌营销案例 | 案例一周 Vol.427",
@@ -29,13 +29,13 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyWWQyRjZYOTNyVDhELWxNZml6amZ1eWlEOF9FTHhpUF9oS28ycUIxVjVkWUtDTUszTVhLcWVHcUJ5UWRCMHItM3FEMWVRWFVKQ2xXUThMOXI?oc=5"
     },
     {
-      "title": "本周值得关注的 6 个品牌营销案例 | 案例一周 Vol.400",
-      "desc": "本周值得关注的 6 个品牌营销案例 | 案例一周 Vol.400 SocialBeta",
+      "title": "2026杰出品牌营销分享会现场",
+      "desc": "2026杰出品牌营销分享会现场 wap.9fzt.com",
       "tags": [
         "创意"
       ],
-      "source": "SocialBeta",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9wWWVLOVQzQlRJNkNUbzg1dEQ3bThGcE9KYllJLUl6dGVNdThla2pCZlZPa3Ixb1pyZEljR2tfSHVhSUNaYmJ1Y0RfOElhdw?oc=5"
+      "source": "wap.9fzt.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5lM3VxeVRON1FIc2EyeFl4NlVQdG41cHRrdk16amFZQnJlVjVfbW1RUkZrVFpyVTkxbEVscjZZMUNCUnVraEhKNDRiUkU1TG5kdnRJb1FXbmdXSkdjUWx1WUMwV05LRU1HbHh3aHI0ZURDVVQ0NUlQUjloS3VOTGM?oc=5"
     },
     {
       "title": "广告创意致胜之道：赢得Z世代与低线城市消费者",
@@ -186,67 +186,31 @@
   ],
   "finance": [
     {
-      "title": "今日投资舆情热点",
-      "desc": "今日投资舆情热点 新浪财经",
-      "tags": [
-        "市场"
-      ],
-      "source": "新浪财经",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MV0JzNzJHQzc2UUlaSGxkSGxmMjdxWWxjdXJDYlNQWHQtVHk5NHA4WHppQlF5LVJKR2ljU1lUTkRtckZTUG9vTXgtdjljeS1UMmxjZmZkdXlId1gyTDlDLUNpN3laYnltSVN5a28xRTk5WHk4V2sybg?oc=5"
-    },
-    {
-      "title": "蔚来：截至今日全国建成10113座充换电站",
-      "desc": "蔚来：截至今日全国建成10113座充换电站 Moomoo",
-      "tags": [
-        "市场"
-      ],
-      "source": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KZTBPTzV2dHplXy1QeUgyWlgxWkR1OEJqek5RUGdtZlBzZnpXU1NGYnJ1dzNuaVRSd2lSOWhleU9fLTJHUkpxSFN3TGFhUktOR0pQaF9HRHNJYkRy?oc=5"
-    },
-    {
-      "title": "A股再现百股涨停 科创综指今日大涨9.90%",
-      "desc": "A股再现百股涨停 科创综指今日大涨9.90% 央广财经",
-      "tags": [
-        "A股"
-      ],
-      "source": "央广财经",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1La3lXdTNxaldIaHZiQU5EX0ZmNk5vQjBzSUpZMkxaRGJMOXVZYjk5OVZVNF9oRVFjenpWWk1vVU81cVdDSEdpZ3UwLURCSWlsZFJWb2dsTDVOTl9sZ19uQUI0TUtfRnpQZzBfcmhDTQ?oc=5"
-    },
-    {
-      "title": "财经早知道｜全国“两会”召开在即，热点前瞻",
-      "desc": "财经早知道｜全国“两会”召开在即，热点前瞻 财新",
-      "tags": [
-        "市场"
-      ],
-      "source": "财新",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iRlRjZ19abm5abFpKek55QlBxTHBwNlNxNEhoZkpEQjlvbklaN0pNTGdDaHNqeWxFOTFONVRCMWoyZzJEeWJoMmNzQ0x0eWo2WUhUbGJNaHU3MlVvWS1iRDVrMU0?oc=5"
-    },
-    {
-      "title": "利好来了！全球股市，发出重要信号！巨额买盘，年底将至",
-      "desc": "利好来了！全球股市，发出重要信号！巨额买盘，年底将至 证券之星",
+      "title": "资本市场周报（2026年第38期）：全球股市联动性观察_宏观研究_研报",
+      "desc": "资本市场周报（2026年第38期）：全球股市联动性观察_宏观研究_研报 证券之星",
       "tags": [
         "市场"
       ],
       "source": "证券之星",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RNVYyZVlVejBibzRwUWRGNkdxQUE3LXI5d25YNDF4Ny16aDY5eWl1TnRkRDdYN2lPek51ZWQ0aThHUzFBOVI5MzV6NGNtVmhac0FuclBiX3FhQ25DS2xpRjFUM24?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BZUV2MUxlVFpMZl9LVmJVMjhIRzBMRVpMWVhjT3ZjeGdaNmpYNXowNzlqWWI4SWRaMUxONndmeWNiRng1ay1WcFJDVncwZzR0M3REVDJibHlabFV5TUgxMTJB?oc=5"
     },
     {
-      "title": "基金经理普遍看涨明年全球股市 美国市场最受青睐",
-      "desc": "基金经理普遍看涨明年全球股市 美国市场最受青睐 新浪财经_金融信息服务商",
+      "title": "全球股市全年涨幅接近“归零”，投行点评：市场已开始担忧增长，而美联储仍在谈论通胀",
+      "desc": "全球股市全年涨幅接近“归零”，投行点评：市场已开始担忧增长，而美联储仍在谈论通胀 新浪财经",
       "tags": [
-        "市场"
+        "货币政策"
       ],
-      "source": "新浪财经_金融信息服务商",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQOWx6ZER1Q25jWEIycGNTM21hdTRTck5ja2xWSWhiT0dRLWpqQV9TTkhsLU5LT0JWVERoUjllQkVvMEdWVmlhekRITTZHRjVyMEVyLVh0eGdxa1lHdnRORFk3Tkl2ZENSSzZ6RVRZMW1laEtHUU9XdnJXdnRzUVFidFJnTEllcW5xTFNvM0ZlTE5fSkNldXZHZHpoYUZ5djdjLU1ZRzFXX18ycnNMX2xBTm9TTko3eG5WVWlDQjN4NnZGWWVBRTZUVXVLWFNqWXFWRU1OUnByS01udFZ5MTlJX0YtZnFDVllMX2dJN0xjcHE5eUtVNlNXYkJrUll2bXBwOF9tN1JONE9YQTJUM3V0MHo5VWJUR2VqTHJUeDBGSTN0ck50eXhwMUFUcw?oc=5"
+      "source": "新浪财经",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uMDd0dzFsb0NGQUVNYU5abzFGYXZocHZCeUZIUjU4OV91UkR3TkQxTHJTb29DYjZYNFNraktQazdZVVlLUldrSnQ3QUdlZzQ0QVRDai1QN2N1UFlMZjRORlZSdVRqdzF0ZHZGUElxb2wzXzhId1NvNw?oc=5"
     },
     {
-      "title": "全球市场：美股较低点大幅反弹 道指翻红 芯片股震荡回升 英伟达跌近4%",
-      "desc": "全球市场：美股较低点大幅反弹 道指翻红 芯片股震荡回升 英伟达跌近4% 东方财富",
+      "title": "《全球市场》亚洲股市上涨，交易员仍担心Nvidia和美国通胀前景",
+      "desc": "《全球市场》亚洲股市上涨，交易员仍担心Nvidia和美国通胀前景 TradingView",
       "tags": [
-        "科技股"
+        "通胀"
       ],
-      "source": "东方财富",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1WR0UwVnV4MVlhTFJWUXJmYXZpc0tHeXhxaEZjY2FzSzVXbG9IUXlLdDZmQTNJdUJycUt0QWFCeXZWMkFwcndVOGFpbWpvWXpKM28zdW80M3BtNE1PYUxtaw?oc=5"
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5YSnBaUFdnRVE4QXdRZmdPV0Q4WXBsd3JTOXhYRXZJZU91ekVyNndZbF9IcTVXS0c2QjlLYzZRRHBaVk5YU0ZaRm1jOGl1ZHQzdjgxNEVqV1V5YlRsa2NlTDdMZTRPQUF5VzZlckdWMmtvYVNxdjhJ?oc=5"
     },
     {
       "title": "财经夜行线1211丨全球股市全线飘绿 市场聚焦AI“泡沫”与加息预期如何冲击资产走势",
@@ -256,6 +220,15 @@
       ],
       "source": "第一财经",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlVHljOVlpM05DTjI4clhNWENaTklwZWUwOTRBcFhacG02MFJWN2g1dUdyWVBQckR5Z1AxYXZMUWVkSFFWcTUwMW1CSVFuYUpyVnhVNg?oc=5"
+    },
+    {
+      "title": "深海评 | 两度加息之后，美联储明年如何行动",
+      "desc": "深海评 | 两度加息之后，美联储明年如何行动 上观新闻",
+      "tags": [
+        "货币政策"
+      ],
+      "source": "上观新闻",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OYnlQU2t5OUZ0dFlnU1I5MFd6RnY3czBQdjhEcEJxZWdSTXlpZ05xUWVhbXoxS2wzcFdvbTRyaktVc0lCQURFRG5sNzZaWHViQS1uNlBiN0Judw?oc=5"
     },
     {
       "title": "美联储加息突传大消息！通胀指标将出炉",
@@ -274,6 +247,15 @@
       ],
       "source": "财联社",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBOci1feFFzSVVGMTdjX1luMmYwLU9xRnFjbGFIS3pGZE1zNTgtdnZWWkVkYzB6YlJIZWJmR3paNmI2MGlPeXhHQQ?oc=5"
+    },
+    {
+      "title": "全球金市：金价持稳，市场静待美国通胀数据寻找美联储利率线索",
+      "desc": "全球金市：金价持稳，市场静待美国通胀数据寻找美联储利率线索 TradingView",
+      "tags": [
+        "货币政策"
+      ],
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YWml2Tnc1WTdCRkNVblZMcWNMWktSaldtOFBYXzJkZk1GZDExcE55eUd3LWtUbVN1ZWpWY09yaDFoZFBGTWc4SnBGbWVvcXQ0UEF4cTA1ZUNUdWpNSlUtR2NSREZXMjJIbEFpdHNsRjh2MnVmeTFN?oc=5"
     }
   ],
   "books": [
@@ -368,21 +350,9 @@
         "科技"
       ],
       "platform": "抖音",
-      "views": "3900万",
+      "views": "2400万",
       "source": "36氪",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yZkpXS0FHX2FHNTBkQUl2aVBfc0hqRDR3Sl9sMEFCbzc1ejJtQ3VrcjBuU0U3YTJ5WnF3bmVwQV81S0NITDJieTFXaVZBQQ?oc=5",
-      "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
-    },
-    {
-      "title": "OiiOii 2.0实测：一句话复刻爆款短片",
-      "desc": "OiiOii 2.0实测：一句话复刻爆款短片 腾讯新闻",
-      "tags": [
-        "热门"
-      ],
-      "platform": "抖音",
-      "views": "4500万",
-      "source": "腾讯新闻",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaaGhMN2lOSlctbmVlY2VoZzFCZFpXbWFDV3hKNTYtcUwxSkJJdVZqMGNvSUhJcGpQLW5mU3RQMG5ZOFN2MnltbkZrSWVLYnBROGVacHVR?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
     },
     {
@@ -398,13 +368,25 @@
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
     },
     {
+      "title": "OiiOii 2.0实测：一句话复刻爆款短片",
+      "desc": "OiiOii 2.0实测：一句话复刻爆款短片 腾讯新闻",
+      "tags": [
+        "热门"
+      ],
+      "platform": "抖音",
+      "views": "4500万",
+      "source": "腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaaGhMN2lOSlctbmVlY2VoZzFCZFpXbWFDV3hKNTYtcUwxSkJJdVZqMGNvSUhJcGpQLW5mU3RQMG5ZOFN2MnltbkZrSWVLYnBROGVacHVR?oc=5",
+      "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
+    },
+    {
       "title": "viral-trends 市场趋势、新闻与投资指南",
       "desc": "viral-trends 市场趋势、新闻与投资指南 OneBullEx",
       "tags": [
         "热门"
       ],
       "platform": "抖音",
-      "views": "5200万",
+      "views": "4500万",
       "source": "OneBullEx",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96d0pibkU5V3huNzkzSmFVRFJfMTdUSnBHdjk4MzZpTEI5TWxKMmxKS0p3eGVfeHRJZUpfdGtNb0szNF9UUnZ5Mi1MbHRYSVNhZ1o2d1FUOU1NTUJ1OFE?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
@@ -416,7 +398,7 @@
         "热门"
       ],
       "platform": "抖音",
-      "views": "2400万",
+      "views": "1800万",
       "source": "腾讯新闻",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XUEJoaUVSc2lZUFktZHhfalFtdEhzRWxNR01kUUk0SUc5SnVDdU5yREtOWWRCYkdmTGFHVDVoLVpTQ0NRejVVNnRLSXd6TXg1bTZxUVhB?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
@@ -428,7 +410,7 @@
         "热门"
       ],
       "platform": "抖音",
-      "views": "2400万",
+      "views": "4500万",
       "source": "RFI",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQME5VMDFzelZzdlJmaElQaldHN2xzUm1VQmdRXzRKRGFQaC1wMHdHaS1TZ21Wa01Eby1veUU5OGJReVVjd0p4alk4SVE0QUdfSng2WEwxNUxUVnhSV3UySjAwbjhWV2h3dFhZdS05ak5hcEZZOUQwMmE5WUx3MDF2TTJEWFUwTWlHN0k4QjBWenByNGFhNXZ6X085SGdPNVVtNkNyRGdpRzNIa05Qb2o5UDllSFdIVjlQRklpNlhjYVBiTkVQRGwwMURpUjVBNkdDTkY4U1o0TWZzRTlIZWttc25HVldVWFcyWXloTjItOThlMmxHYmdRaHdXb3Byak8wSnFEU3l1YVFuSlFoSXZhdmVZcHk?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
@@ -452,7 +434,7 @@
         "生活"
       ],
       "platform": "抖音",
-      "views": "2400万",
+      "views": "3100万",
       "source": "cn.dailyeconomic.com",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jRlpWVmxZUTYxZVo3QXN3NFJ0OVFPVzFZcENtN1hfN0s1R2x6elI2QTZuVnhxVHBMSFY0UTVPeXM1ajBXMHM1dUVwVGlSRm9Yd3ltSkpOLWRubGlDblpOeGtn?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
@@ -464,7 +446,7 @@
         "热门"
       ],
       "platform": "抖音",
-      "views": "1200万",
+      "views": "1800万",
       "source": "新榜",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95RmFXWFk2ZkNOcFZWa2MzNzdRRTVJTS1WaEpSWmh5eHN0SHh2d0hUM2RsYTRleHVlbVhQQklsYVhhdTFJQm5GS29oS1FLb2N6bHNJRVNR?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
