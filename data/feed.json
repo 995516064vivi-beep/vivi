@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "brand": [
     {
       "title": "本周值得关注的 6 个品牌营销案例 | 案例一周 Vol.428",
@@ -94,15 +94,6 @@
   ],
   "design": [
     {
-      "title": "主编探展丨盘点广州设计周，四大趋势+2027新解法！",
-      "desc": "主编探展丨盘点广州设计周，四大趋势+2027新解法！ wenxuan.news",
-      "tags": [
-        "趋势"
-      ],
-      "source": "wenxuan.news",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3S1BzOUZPdUtEcTRjUHZoTlduNWltbVFDd1dmbU1Jak1oZFVjOWlfNkd1TWdJOXh6YUFFUUlqVzFnSnhpcGRER3pTLWYwcWtxeFBvem1zMmQ?oc=5"
-    },
-    {
       "title": "首届抖音时尚设计师大赛收官：中国时尚的新面孔与新趋势在抖音持续生长",
       "desc": "首届抖音时尚设计师大赛收官：中国时尚的新面孔与新趋势在抖音持续生长 中华网",
       "tags": [
@@ -128,6 +119,15 @@
       ],
       "source": "新榜",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNMzF4eHk3NTd1cW5hRHF4S1RneHdpcEszNll6bkVsaGU2MFoxajRhckdndU53VHpRb0k2YlN6MFNQc2stUXF3VlhCMnVUdjVQTHRqLUt3?oc=5"
+    },
+    {
+      "title": "TINTAshift智能变色美甲亮相施华洛世奇灵感趋势发布会_产经_资讯频道",
+      "desc": "TINTAshift智能变色美甲亮相施华洛世奇灵感趋势发布会_产经_资讯频道 信阳新闻网",
+      "tags": [
+        "趋势"
+      ],
+      "source": "信阳新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8yOElmV1hBaUtyeWJ2Y0NLVTdfQm12ZFlGakd2TkMtVkxldEhKRE0zMDRpRXVLWVlpemJkWlBBaHdiWlhQWmQ1VDZENnR4OWxiSWVJcWhBYmhYVk0?oc=5"
     },
     {
       "title": "为什么AI生成的代码更青睐Web标准",
@@ -195,13 +195,13 @@
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoMi1TOVhjWk5jU0R6RG5yU0dQZmJjTVkyWnN0VE1ZUTBhTFdJMEpsVFBjakgtVDZJa0RMaUItWFdZdzlER2U2UQ?oc=5"
     },
     {
-      "title": "12月24日收盘点评（wx关注聚典升升小程序看热点方向）",
-      "desc": "12月24日收盘点评（wx关注聚典升升小程序看热点方向） 新浪网",
+      "title": "A股停牌提示：11股今日停牌",
+      "desc": "A股停牌提示：11股今日停牌 东方财富",
       "tags": [
-        "市场"
+        "A股"
       ],
-      "source": "新浪网",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWXpaU0lOM1pZd0FSOGRQMWNMSnJQX2FmRGEtNGktMVNCNGRvWE1qR3VKZDIweE1tWmFaZVJMNFlMc3NrUlVjS0dmUk5ma1BDQlhJLV8yVVdfdW1FOUlHakxJdGhDczBMWll2c3BSSFlCd0s0NDc4aWI2UkxnRlpDYXYwLW0?oc=5"
+      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE93cmtQOTdYSGZmQklFUEZmOFV3aWx3eGNFaVFUaVZYa1U4Tnc3WHZ4bWF1YXVYVWJORHdvQkpPSXQ0amxhX3prbmtnX3VhdXd6ZjB1T19wdENNTFFzUEZtQWE0RVptOUhHaHNaZ3FTV0RTZw?oc=5"
     },
     {
       "title": "ETF日报：近期市场整体缩量震荡，热点轮动速度较快，单一行业主题的波动和择时难度均有所上升",
@@ -213,13 +213,13 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOR21qV3NjY2I3X1dIV2RhUEUwT0tMSE9QUUNldi1YUGlBVmMtRXJxVWtNeHJMSUxyeXh5SnRvTEZLTEp3S21RblZldkRZbWRJT0ZWYTlocnk3SW5VNEZYQlMydF9mSXRmMXNLbENQb3VhVE95ZWZCaVFrRWd2ZXNKbVlEWGZucUdYTkY4UC11cVFweF9RWUFnZm1sVTRjbTdLR2FUVg?oc=5"
     },
     {
-      "title": "〔株式・今日の見通し〕続伸＝米株高引き継ぐ（２１日）",
-      "desc": "〔株式・今日の見通し〕続伸＝米株高引き継ぐ（２１日） Moomoo",
+      "title": "早新闻 | 重磅金融论坛，今日开幕",
+      "desc": "早新闻 | 重磅金融论坛，今日开幕 21财经",
       "tags": [
         "市场"
       ],
-      "source": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uUjJMSnhmUmI0Y05JbGl5ZE10d1htcXl2ZE8tUGZlTHlTcTV6dU9mSFJYd0FNVWZ3NGdWVmIwOGh4WU9SNzkxcC1VbFRKQ2xSU3JhMXMxLW12eU40?oc=5"
+      "source": "21财经",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSFNqeFNEQl9GM0xCXzhPWWotUk9Nekp5TzM2cTZVdHJRek9UT0tDT3NlQTdVM0hzVzc1VEREdzJSZG9vMEJicVZvMzI5V2twY3VCN085MzdxNHpqMnRXY0ZTbFhyTmxiSTJSSDBEZ0FLWG02Y0dfVVktc202QWRlYjlYcFkwc0EwS0VRdGp0RQ?oc=5"
     },
     {
       "title": "油价冲击下美股暂时领跑全球市场| 摩根大通私人银行亚洲",
@@ -249,13 +249,13 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pWUdGR2pSeml4cWtoYkFoTjBQLTdLTldrVW12X3l2b3Z0dGNZbWRRTFMzNUVXeEoxVC00bXRuNURzOXpMZEpSTmVET0c0Vm5qUlJUMFc0amU5MXAxYzRoOWxBNFJ3MUROY29FT3dVMzc?oc=5"
     },
     {
-      "title": "《全球市场》亚洲股市小涨，因特朗普对全面限制芯片出口持保留态度",
-      "desc": "《全球市场》亚洲股市小涨，因特朗普对全面限制芯片出口持保留态度 TradingView",
+      "title": "海外研选 | 高盛：2027年全球股市仍看涨 企业盈利增速或显著放缓",
+      "desc": "海外研选 | 高盛：2027年全球股市仍看涨 企业盈利增速或显著放缓 财联社",
       "tags": [
-        "科技股"
+        "市场"
       ],
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvRk1ROFdibVNXc3JlbzVjNmRqcFRQcllEMUxvZVBGVmY3cDBWcTdqQmkwY0FJdVlzNG9EaTVJS08xZGVFcEVzQlE4NEFBT3h6T3hYcGdyaTNPeGw5UzlsSDVEckQ5MFFRUGRhaEpiZWdnM2VTZUln?oc=5"
+      "source": "财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBczVlcFFBelY3UzF4dFR3MFh4ZlFjMTlYaUZiZmQ5TlNvYTR1cjI4aVRwM1otQmJwUVlKYXJabE5qRzBuSnhHaQ?oc=5"
     },
     {
       "title": "美联储2026“最后一舞”：今晚这几大看点比加息更重要！",
@@ -267,13 +267,13 @@
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0wbTZYWnpzYTQtanZodzBXLXJMblEzdmxVa29mdE11M1lseGMtQnBfb0NXU2NUeTdWT2hXUHhvYjJYREdVSXRSXw?oc=5"
     },
     {
-      "title": "美国9月CPI今晚揭晓：整体通胀或创5个月最大涨幅，可能重塑美联储利率路径-市场参考",
-      "desc": "美国9月CPI今晚揭晓：整体通胀或创5个月最大涨幅，可能重塑美联储利率路径-市场参考 金十数据",
+      "title": "加息在即？特朗普再向美联储“开炮”：根本没有通胀 高利率不可持续！",
+      "desc": "加息在即？特朗普再向美联储“开炮”：根本没有通胀 高利率不可持续！ 东方财富",
       "tags": [
         "货币政策"
       ],
-      "source": "金十数据",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9IYkZhbHBibEFNZlVPUllrdTItbnVldk1IZ0hpODlGbXlKQnNhQXFQRUtuZE1Wbm1JZEF5WldRRWd2VXNqRTBpb1N6U0JydUU?oc=5"
+      "source": "东方财富",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVNV9DUDRiY0x1cGVOTDdqZjVQWkpYR2szeDBSQlViWVhRNWliTVk0QS1XMUZ0YzZrOXplald5NnNjYm5TWm1ST1J1bDI5NVdkQkFXVmZhZEZHelpoSEFjdw?oc=5"
     }
   ],
   "books": [
@@ -356,7 +356,7 @@
         "科技"
       ],
       "platform": "抖音",
-      "views": "1200万",
+      "views": "4500万",
       "source": "36Kr",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yZkpXS0FHX2FHNTBkQUl2aVBfc0hqRDR3Sl9sMEFCbzc1ejJtQ3VrcjBuU0U3YTJ5WnF3bmVwQV81S0NITDJieTFXaVZBQQ?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
@@ -368,7 +368,7 @@
         "热门"
       ],
       "platform": "抖音",
-      "views": "1800万",
+      "views": "3100万",
       "source": "腾讯新闻",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaaGhMN2lOSlctbmVlY2VoZzFCZFpXbWFDV3hKNTYtcUwxSkJJdVZqMGNvSUhJcGpQLW5mU3RQMG5ZOFN2MnltbkZrSWVLYnBROGVacHVR?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
@@ -380,7 +380,7 @@
         "热门"
       ],
       "platform": "抖音",
-      "views": "5200万",
+      "views": "1200万",
       "source": "证券之星",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYNDdVRzNFcFBOM2o4T0VISThZZHFzeGZDVTlTU0p0ZWQ0N0w3cmlsZTBMU25Fdi02cjI4VTd0RHVfWWpmQjRwQVdZcFFJVTVrcnNjdFgyb3NmU3U1R2JHMnJNY0k?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
@@ -392,7 +392,7 @@
         "科技"
       ],
       "platform": "抖音",
-      "views": "1800万",
+      "views": "4500万",
       "source": "新榜",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41dkREX0N6TWp1dWVsZHRKc3pKczIxbG1LZjhoV1Q5b0RldVFhNEIxc2hQZUNDVTBiX0E5NzdmV1BaNUhHT2FMM2lHSWwzOVA3TFc1djlR?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
@@ -404,9 +404,21 @@
         "热门"
       ],
       "platform": "抖音",
-      "views": "1200万",
+      "views": "5200万",
       "source": "QQ News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XUEJoaUVSc2lZUFktZHhfalFtdEhzRWxNR01kUUk0SUc5SnVDdU5yREtOWWRCYkdmTGFHVDVoLVpTQ0NRejVVNnRLSXd6TXg1bTZxUVhB?oc=5",
+      "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
+    },
+    {
+      "title": "viral-trends 市场趋势、新闻与投资指南",
+      "desc": "viral-trends 市场趋势、新闻与投资指南 OneBullEx",
+      "tags": [
+        "热门"
+      ],
+      "platform": "抖音",
+      "views": "3100万",
+      "source": "OneBullEx",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96d0pibkU5V3huNzkzSmFVRFJfMTdUSnBHdjk4MzZpTEI5TWxKMmxKS0p3eGVfeHRJZUpfdGtNb0szNF9UUnZ5Mi1MbHRYSVNhZ1o2d1FUOU1NTUJ1OFE?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
     },
     {
@@ -416,33 +428,21 @@
         "热门"
       ],
       "platform": "抖音",
-      "views": "3100万",
+      "views": "1800万",
       "source": "RFI",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQME5VMDFzelZzdlJmaElQaldHN2xzUm1VQmdRXzRKRGFQaC1wMHdHaS1TZ21Wa01Eby1veUU5OGJReVVjd0p4alk4SVE0QUdfSng2WEwxNUxUVnhSV3UySjAwbjhWV2h3dFhZdS05ak5hcEZZOUQwMmE5WUx3MDF2TTJEWFUwTWlHN0k4QjBWenByNGFhNXZ6X085SGdPNVVtNkNyRGdpRzNIa05Qb2o5UDllSFdIVjlQRklpNlhjYVBiTkVQRGwwMURpUjVBNkdDTkY4U1o0TWZzRTlIZWttc25HVldVWFcyWXloTjItOThlMmxHYmdRaHdXb3Byak8wSnFEU3l1YVFuSlFoSXZhdmVZcHk?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
     },
     {
-      "title": "Mother-Son Animated Film Niu Lai Rides Mockery to Box Off...",
-      "desc": "Mother-Son Animated Film Niu Lai Rides Mockery to Box Off... X",
+      "title": "AI Video of Jensen Huang as Michael Jackson Wows Crowds",
+      "desc": "AI Video of Jensen Huang as Michael Jackson Wows Crowds X",
       "tags": [
-        "热门"
+        "科技"
       ],
       "platform": "抖音",
       "views": "5200万",
       "source": "X",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iUzlSM0tZSm0zSE16cm1GdXU2eG5VMkFCQzBUbW9SQlZTRGZWMWR0WVBSeEtJNzEyYXlNSmJxNHpzVXk0eXh5VXR3VnJsNGQtVGVkNHRvbw?oc=5",
-      "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
-    },
-    {
-      "title": "What's trending online?一起开启英文社交平台之旅吧",
-      "desc": "What's trending online?一起开启英文社交平台之旅吧 中国日报网英语点津",
-      "tags": [
-        "热门"
-      ],
-      "platform": "抖音",
-      "views": "1800万",
-      "source": "中国日报网英语点津",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNS1BCQ21lRXFZd095RHVPamhuM2lNSGZkUXlvQUpuQVBIeS1aMUpPWGlnWUFpLS1JeDBpR2xtblF5N1QzVXgzbFNZX251N0JaYTlTNnBMRG9GTG82T3o0OWJ4ZkdHWGFlNzdEYnNfVlRCcEF4eFBId3daVUgzQUVidmotZ28?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DdUlLMWVEREhlNUZ6bE9Ya1ZUQ2VPeHotSHBSeHVSTVY1bnZYaUk3VXRsNHQzR0pVS0l3Ul90a1JEVVJWdHZqckR6ZXJ6QXIzZGxIRXFmOA?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
     },
     {
@@ -452,7 +452,7 @@
         "生活"
       ],
       "platform": "抖音",
-      "views": "2400万",
+      "views": "1800万",
       "source": "cn.dailyeconomic.com",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5jRlpWVmxZUTYxZVo3QXN3NFJ0OVFPVzFZcENtN1hfN0s1R2x6elI2QTZuVnhxVHBMSFY0UTVPeXM1ajBXMHM1dUVwVGlSRm9Yd3ltSkpOLWRubGlDblpOeGtn?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
@@ -464,7 +464,7 @@
         "热门"
       ],
       "platform": "抖音",
-      "views": "4500万",
+      "views": "5200万",
       "source": "每日经济新闻",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ialVPQjA5YVZzbFBYdDVINnllQzQzMHI1TE1DV25VdElXb0k3akVuWDZjQ0JxNzZBemNlY1pLZmhILXdlTzR6aWtlQURGZF9KZThHYktzTWFWbTgzWEVYVnlpazJJUQ?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
