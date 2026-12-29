@@ -20,15 +20,6 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQXd1V0N5LWhCN1h5eG5vclNXTWEyYUZ0ekJjcWl0VWtPV0llWERzZ0RUYWxUdlhZekEwa0RiN2J0eVZ2enV5SFBVT2NhYVN2akdhak1DaEpBS1kwYWdtZldPTlpaNjlYWmEyWEZ6ZjZlMTRDRVlIc2dMQUgwWFU5ODZVeUNLbVhHcERBUUZzUQ?oc=5"
     },
     {
-      "title": "一周营销案例速读",
-      "desc": "一周营销案例速读 微博",
-      "tags": [
-        "创意"
-      ],
-      "source": "微博",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYUlXdHRYUXdCNmJIVlZSckpkVlNqdlUtOVo0Rmh4Ri13ZHl5ZmZVdnVucDZzSmNQT3dheS1ZSzU0QXI4TDJpSUdwcGxLY3p4OUIxMnVMQUphWmZJS0I2OEV2TTI2eVAxc00xTnotelpucFk3X2paMUN1QkJVR0pUY2JZYUI?oc=5"
-    },
-    {
       "title": "深蓝保十周年营销案例荣获“2026年度杰出体验营销案例”",
       "desc": "深蓝保十周年营销案例荣获“2026年度杰出体验营销案例” 经济观察网",
       "tags": [
@@ -36,6 +27,15 @@
       ],
       "source": "经济观察网",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAyWWQyRjZYOTNyVDhELWxNZml6amZ1eWlEOF9FTHhpUF9oS28ycUIxVjVkWUtDTUszTVhLcWVHcUJ5UWRCMHItM3FEMWVRWFVKQ2xXUThMOXI?oc=5"
+    },
+    {
+      "title": "重磅官宣！徐行出任2026杰出品牌营销案例专家评委",
+      "desc": "重磅官宣！徐行出任2026杰出品牌营销案例专家评委 搜狐网",
+      "tags": [
+        "创意"
+      ],
+      "source": "搜狐网",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1RcmJRMGhmOUtLMEdSNldYMVpodmR6OTEtSzNzbmN4UUVqNkJsdXhYendJQ1pOZmw4LWgwMjRkR2pjcWdXaTJZUWpjc3hrWk1yZlE?oc=5"
     },
     {
       "title": "广告创意致胜之道：赢得Z世代与低线城市消费者",
@@ -130,15 +130,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNMzF4eHk3NTd1cW5hRHF4S1RneHdpcEszNll6bkVsaGU2MFoxajRhckdndU53VHpRb0k2YlN6MFNQc2stUXF3VlhCMnVUdjVQTHRqLUt3?oc=5"
     },
     {
-      "title": "为什么AI生成的代码更青睐Web标准",
-      "desc": "为什么AI生成的代码更青睐Web标准 Pasquale Pillitteri",
-      "tags": [
-        "趋势"
-      ],
-      "source": "Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWEFETFFYOTg2b2ZmZmxZeHNxR0FnNDFHWWxJMjNwdVhZZXBUdFZYODdPNmdMN21fN2RoOHVXUmJaN1pDaVNGYkhTck8yWmxRTEFWM1FMbkM4RHF5bHB6M1E2TVlYa2Y4dGV2M2N5bENSLUJwZllpQjF6eV9vbU15WQ?oc=5"
-    },
-    {
       "title": "Mac 触控应用，如何调整代码并用 iPad 测试",
       "desc": "Mac 触控应用，如何调整代码并用 iPad 测试 Pasquale Pillitteri",
       "tags": [
@@ -157,13 +148,22 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORlpTUnpxcjBkMDJjaWJsRmJHME5GQi1Rc0F5N1IwQWNhV3FwMVRvTXJTSDFkMjQ5ajVkLWdtbHhDNlJScDdhT1VWSERacUtCeXZrWXFYM3U5a1M5WExhWGJtcVYxN2ROZVREWUlZUy1oOU1lS19BTjM5RnctS1RXYjBLZ1JfeFFp?oc=5"
     },
     {
-      "title": "网站改版后销量下滑：真实数据怎么说",
-      "desc": "网站改版后销量下滑：真实数据怎么说 Pasquale Pillitteri",
+      "title": "iPhone Duo 应用适配，代码要改什么以及旧应用怎么办",
+      "desc": "iPhone Duo 应用适配，代码要改什么以及旧应用怎么办 Pasquale Pillitteri",
       "tags": [
         "灵感"
       ],
       "source": "Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1ZfdXJoSUtvSW9fR0tacGtTTkJUTGIzbkIwQ1JrQmtOb1Vrck5KVWgwM2dZZU8tMm5veWZTaF9UbjNDU011LWdQbEZfU2psU3lrVUhFTi1vSW0tV3BLU2NsNkJTbVpsRERVbncycXpBNXEyVDNBS2ZxOTBreXNCWA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EZ2pDRHhmdnZDSDRjVTg5dlhQTDFXM09ndWJrVVRnNHJ2Q0tVMGVwZlZhVHlCVURIMm9YVi1odWFsZUhJY3pOanp2R0x1X0tXcmlpNVRVaThUbjdSWXhuOTl1WE1fSm1OcGgzcXMxekx5MTRtdE1HUmFn?oc=5"
+    },
+    {
+      "title": "Autonomous Computer：在家免费搭建你的本地 AI (2026)",
+      "desc": "Autonomous Computer：在家免费搭建你的本地 AI (2026) Pasquale Pillitteri",
+      "tags": [
+        "趋势"
+      ],
+      "source": "Pasquale Pillitteri",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeEdvUDFjWlEzSHBKc3F1WEhfenJUMTNTeWxiOFZCWGNJNHgwWjI1MlRaLXNZWjJXWjNnZDdrYTlOX0JYakJKblhRQzV6R1owWGQ4bDV4N0lxd21WWkJMRlYzVUQwUDVyLUszYmZkOThTczZSSVdfaWFSMjhOb0E5M3pKNGs?oc=5"
     },
     {
       "title": "Lovart: Enabling precise, creative auto-design with human designer-like AI agent",
@@ -186,22 +186,13 @@
   ],
   "finance": [
     {
-      "title": "A股停牌提示：11股今日停牌",
-      "desc": "A股停牌提示：11股今日停牌 东方财富",
-      "tags": [
-        "A股"
-      ],
-      "source": "东方财富",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE93cmtQOTdYSGZmQklFUEZmOFV3aWx3eGNFaVFUaVZYa1U4Tnc3WHZ4bWF1YXVYVWJORHdvQkpPSXQ0amxhX3prbmtnX3VhdXd6ZjB1T19wdENNTFFzUEZtQWE0RVptOUhHaHNaZ3FTV0RTZw?oc=5"
-    },
-    {
-      "title": "Skylark Holdings的买入优势金额为48.69亿日元",
-      "desc": "Skylark Holdings的买入优势金额为48.69亿日元 Moomoo",
+      "title": "今日日股牛熊榜 | 日冷上涨13.91%，领涨日经成分股，铠侠成交额占据榜首。",
+      "desc": "今日日股牛熊榜 | 日冷上涨13.91%，领涨日经成分股，铠侠成交额占据榜首。 Moomoo",
       "tags": [
         "市场"
       ],
       "source": "Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaGoyRnJocWJUNVdpRENfTzFtS2pIbjBtYXlKcEQ0TEhUMy1wYVVpTmRVanB0ZUh2Vk43ZmVIRVNlcnVLa1o3eU44VEUxa3N5TV92LWItWjdkTHJ5Zlk2QklhWnlKQ01xMkNacC14eU9qSVRBYWpSQ1JoZWZMZTFxSlloc1JmbkpZOTBxNURfMFVLcy16cFRPbFlKYW10QlJ4b2k0?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNTNyQkhhNFVEbjlsV3p5N2NkSk9VeHo2T0E5MlJLb09HTlZ5TUFBdWlYSDYyVFdDNERVN3VoRFpYRjZWUFBIS2pUSXV0cktYTVpHSGxLVFRvVDZicmQ0cnc5VTJkdVVpUTE2WTAyNE5nS2NtVEM3UlB4S205emZYUFJBUXBnemh3Nnp3NGZVUVdweHFZMkFTa3JCTk9FSXdXTndVdUlPN0NFWjJD?oc=5"
     },
     {
       "title": "周末休市不无聊，AI 把俄乌局势对股市的影响梳理明白了|芝麻 AI|俄乌|中东_新浪新闻",
@@ -222,6 +213,15 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSFNqeFNEQl9GM0xCXzhPWWotUk9Nekp5TzM2cTZVdHJRek9UT0tDT3NlQTdVM0hzVzc1VEREdzJSZG9vMEJicVZvMzI5V2twY3VCN085MzdxNHpqMnRXY0ZTbFhyTmxiSTJSSDBEZ0FLWG02Y0dfVVktc202QWRlYjlYcFkwc0EwS0VRdGp0RQ?oc=5"
     },
     {
+      "title": "全球跳水，两大利空突袭",
+      "desc": "全球跳水，两大利空突袭 凤凰网",
+      "tags": [
+        "市场"
+      ],
+      "source": "凤凰网",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3NWdscW5Rc290Y25oMzJPOVRUNVpNS05Hb0lZdlowdGpQZEh0YUVTUFl2WmktU1BLcFQ1WU1CSEhEYWxPWTVKVXMxdzcxYVh6?oc=5"
+    },
+    {
       "title": "财经夜行线1211丨全球股市全线飘绿 市场聚焦AI“泡沫”与加息预期如何冲击资产走势",
       "desc": "财经夜行线1211丨全球股市全线飘绿 市场聚焦AI“泡沫”与加息预期如何冲击资产走势 第一财经",
       "tags": [
@@ -229,15 +229,6 @@
       ],
       "source": "第一财经",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBlVHljOVlpM05DTjI4clhNWENaTklwZWUwOTRBcFhacG02MFJWN2g1dUdyWVBQckR5Z1AxYXZMUWVkSFFWcTUwMW1CSVFuYUpyVnhVNg?oc=5"
-    },
-    {
-      "title": "盘点定义2026年全球市场的12笔标志性交易：韩国股市熔断11 次、AI 天才跌落神坛、内幕交易暴赚10 倍...",
-      "desc": "盘点定义2026年全球市场的12笔标志性交易：韩国股市熔断11 次、AI 天才跌落神坛、内幕交易暴赚10 倍... PANews",
-      "tags": [
-        "市场"
-      ],
-      "source": "PANews",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52eXphX0FrcmpDNjV5allZY1B4bVNEYUJCXzJlTTRJVGo3Wlo0MTFwMmtCdjVMTE9Qamx1QVdXNTYxeDJwcW1HSDdZbVdXcm53cTI1WmxiWWZSVk5Gd0RwMzVVY2phUUM2MC13MzBxcE83Z2NxcTRNNmVqWUhyNjg?oc=5"
     },
     {
       "title": "油价冲击下美股暂时领跑全球市场| 摩根大通私人银行亚洲",
@@ -258,13 +249,22 @@
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBczVlcFFBelY3UzF4dFR3MFh4ZlFjMTlYaUZiZmQ5TlNvYTR1cjI4aVRwM1otQmJwUVlKYXJabE5qRzBuSnhHaQ?oc=5"
     },
     {
-      "title": "加息到4%仅是开始？揭开美联储“零实际利率”陷阱：华尔街得小心！",
-      "desc": "加息到4%仅是开始？揭开美联储“零实际利率”陷阱：华尔街得小心！ 财联社",
+      "title": "民主党大胜，全球股市“先崩后拉”、金银大涨，市场在交易什么？",
+      "desc": "民主党大胜，全球股市“先崩后拉”、金银大涨，市场在交易什么？ 华尔街见闻",
+      "tags": [
+        "市场"
+      ],
+      "source": "华尔街见闻",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01VGp1UDRuRzJyd0tvVGU3Nk5jb3czYkFHeHNHdHQyNHlhYlZDLXBPOWgyZWdFc1B4Y1o1Q1Z0dDJzOV9Ed2RWV3RLOTRmdjY0Zzhj?oc=5"
+    },
+    {
+      "title": "美联储2026“最后一舞”：今晚这几大看点比加息更重要！",
+      "desc": "美联储2026“最后一舞”：今晚这几大看点比加息更重要！ 财联社",
       "tags": [
         "货币政策"
       ],
       "source": "财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuRDk2VG51UVV4cUZUT0FEeVZuV3BodE9uOVM4VEZPamNVLUNWYUtqUDhHMGVxcG8zVTM4Qk16UTVwOURhMDdEMQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0wbTZYWnpzYTQtanZodzBXLXJMblEzdmxVa29mdE11M1lseGMtQnBfb0NXU2NUeTdWT2hXUHhvYjJYREdVSXRSXw?oc=5"
     },
     {
       "title": "加息在即？特朗普再向美联储“开炮”：根本没有通胀 高利率不可持续！",
@@ -350,15 +350,27 @@
   ],
   "idea": [
     {
-      "title": "服务54万商家后 AINU AI打造爆款视频自动化生产流水线",
-      "desc": "服务54万商家后 AINU AI打造爆款视频自动化生产流水线 36Kr",
+      "title": "扒了上百条AI爆款视频，我们得出了6点观察",
+      "desc": "扒了上百条AI爆款视频，我们得出了6点观察 36Kr",
       "tags": [
         "科技"
       ],
       "platform": "抖音",
-      "views": "1200万",
+      "views": "1800万",
       "source": "36Kr",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvNGRMME1taF81M0lNdW0yZFBCSEg4dEltVlhDR0g4bFlRcHlGZ0pLT1BzU3Y2VVhmR1FnRHNoalJSRWM4OVNnWjY5ck84Ymlaa3A0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yZkpXS0FHX2FHNTBkQUl2aVBfc0hqRDR3Sl9sMEFCbzc1ejJtQ3VrcjBuU0U3YTJ5WnF3bmVwQV81S0NITDJieTFXaVZBQQ?oc=5",
+      "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
+    },
+    {
+      "title": "OiiOii 2.0实测：一句话复刻爆款短片",
+      "desc": "OiiOii 2.0实测：一句话复刻爆款短片 腾讯新闻",
+      "tags": [
+        "热门"
+      ],
+      "platform": "抖音",
+      "views": "1200万",
+      "source": "腾讯新闻",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaaGhMN2lOSlctbmVlY2VoZzFCZFpXbWFDV3hKNTYtcUwxSkJJdVZqMGNvSUhJcGpQLW5mU3RQMG5ZOFN2MnltbkZrSWVLYnBROGVacHVR?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
     },
     {
@@ -368,7 +380,7 @@
         "热门"
       ],
       "platform": "抖音",
-      "views": "3100万",
+      "views": "5200万",
       "source": "证券之星",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYNDdVRzNFcFBOM2o4T0VISThZZHFzeGZDVTlTU0p0ZWQ0N0w3cmlsZTBMU25Fdi02cjI4VTd0RHVfWWpmQjRwQVdZcFFJVTVrcnNjdFgyb3NmU3U1R2JHMnJNY0k?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
@@ -380,21 +392,9 @@
         "科技"
       ],
       "platform": "抖音",
-      "views": "1200万",
+      "views": "5200万",
       "source": "新榜",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41dkREX0N6TWp1dWVsZHRKc3pKczIxbG1LZjhoV1Q5b0RldVFhNEIxc2hQZUNDVTBiX0E5NzdmV1BaNUhHT2FMM2lHSWwzOVA3TFc1djlR?oc=5",
-      "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
-    },
-    {
-      "title": "“王妈宇宙”红果收藏超300万，博主集体入局短剧，内容行业的新机会来了？",
-      "desc": "“王妈宇宙”红果收藏超300万，博主集体入局短剧，内容行业的新机会来了？ 新榜",
-      "tags": [
-        "热门"
-      ],
-      "platform": "抖音",
-      "views": "1200万",
-      "source": "新榜",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44M3lJd2RuOGFubVJ6U19GcVVHd3dVQjY5VkREYU9lQWtMM0FDaGFoekZycG0xczM5a19IZVpKb0EtbGF3ZnZIVFVUN0IzYmthRlBoUnFR?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
     },
     {
@@ -404,7 +404,7 @@
         "热门"
       ],
       "platform": "抖音",
-      "views": "1200万",
+      "views": "4500万",
       "source": "QQ News",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XUEJoaUVSc2lZUFktZHhfalFtdEhzRWxNR01kUUk0SUc5SnVDdU5yREtOWWRCYkdmTGFHVDVoLVpTQ0NRejVVNnRLSXd6TXg1bTZxUVhB?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
@@ -416,7 +416,7 @@
         "热门"
       ],
       "platform": "抖音",
-      "views": "4500万",
+      "views": "2400万",
       "source": "RFI",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQME5VMDFzelZzdlJmaElQaldHN2xzUm1VQmdRXzRKRGFQaC1wMHdHaS1TZ21Wa01Eby1veUU5OGJReVVjd0p4alk4SVE0QUdfSng2WEwxNUxUVnhSV3UySjAwbjhWV2h3dFhZdS05ak5hcEZZOUQwMmE5WUx3MDF2TTJEWFUwTWlHN0k4QjBWenByNGFhNXZ6X085SGdPNVVtNkNyRGdpRzNIa05Qb2o5UDllSFdIVjlQRklpNlhjYVBiTkVQRGwwMURpUjVBNkdDTkY4U1o0TWZzRTlIZWttc25HVldVWFcyWXloTjItOThlMmxHYmdRaHdXb3Byak8wSnFEU3l1YVFuSlFoSXZhdmVZcHk?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
@@ -434,15 +434,15 @@
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
     },
     {
-      "title": "Reborn cute moments 😍😍🥹 #reels #bts #trend #kdrama #cdrama #fyp #reborn #viral",
-      "desc": "Reborn cute moments 😍😍🥹 #reels #bts #trend #kdrama #cdrama #fyp #reborn #viral YouTube",
+      "title": "Mother-Son Animated Film Niu Lai Rides Mockery to Box Off...",
+      "desc": "Mother-Son Animated Film Niu Lai Rides Mockery to Box Off... X",
       "tags": [
         "热门"
       ],
-      "platform": "YouTube",
+      "platform": "抖音",
       "views": "1200万",
-      "source": "YouTube",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE03SnN4bi1FRlRPTTZHY1kxWUxJV21fTGFkT0RlOTYzNWFjQjRrdDBtV21mS0VVcUttcE40VjN6cmFISldLbC10aVBJYkUzRVRT?oc=5",
+      "source": "X",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5iUzlSM0tZSm0zSE16cm1GdXU2eG5VMkFCQzBUbW9SQlZTRGZWMWR0WVBSeEtJNzEyYXlNSmJxNHpzVXk0eXh5VXR3VnJsNGQtVGVkNHRvbw?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
     },
     {
@@ -464,7 +464,7 @@
         "热门"
       ],
       "platform": "抖音",
-      "views": "3900万",
+      "views": "4500万",
       "source": "每日经济新闻",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ialVPQjA5YVZzbFBYdDVINnllQzQzMHI1TE1DV25VdElXb0k3akVuWDZjQ0JxNzZBemNlY1pLZmhILXdlTzR6aWtlQURGZF9KZThHYktzTWFWbTgzWEVYVnlpazJJUQ?oc=5",
       "why": "由大数据检索到的近期高传播内容，建议结合「强冲突开头 + 真实情绪 + 可复制结构」拆解复用。"
